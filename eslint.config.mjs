@@ -12,6 +12,11 @@ const compat = new FlatCompat({
 const eslintConfig = [
   ...compat.extends("next/core-web-vitals"),
   {
+    rules: {
+      indent: ["error", 2],
+    },
+  },
+  {
     ignores: [
       "node_modules/**",
       ".next/**",
